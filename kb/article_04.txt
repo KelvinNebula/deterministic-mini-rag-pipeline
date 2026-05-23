@@ -1,0 +1,6 @@
+Title: Demo account behaviour
+Section: Practice trading features
+
+A demo account is a practice trading account funded with virtual money. It allows you to trade and test strategies without risking real funds. Demo accounts replicate real market conditions and pricing, making them ideal for learning the platform.
+
+You can switch between demo and real accounts without losing your trading history. Each account maintains separate transaction logs and profit/loss records. Demo accounts do not expire, so you can use them indefinitely for practice.

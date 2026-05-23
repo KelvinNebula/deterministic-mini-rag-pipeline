@@ -1,0 +1,10 @@
+Title: Cash withdrawal processing
+Section: Withdrawal timelines
+
+Bank withdrawals may take 1 to 3 business days after approval. The exact timeline depends on your bank and the withdrawal method chosen. For standard bank transfers, expect 2-3 business days.
+
+Express withdrawals via selected payment methods may complete within 24 hours. However, weekends and public holidays are not counted as business days, so a withdrawal initiated on Friday may not appear in your account until the following Tuesday.
+
+Wire transfers typically process faster than bank transfers but incur higher fees. Cryptocurrency withdrawals depend on network confirmation times and your chosen exchange; these can take anywhere from minutes to hours.
+
+Always verify your banking details before initiating a withdrawal to avoid delays due to incorrect account information.

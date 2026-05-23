@@ -1,0 +1,57 @@
+[
+  {
+    "query_id": "Q1",
+    "answer_label": "grounded_answer",
+    "answer": "A demo account is a practice trading account funded with virtual money. [Demo account behaviour \u00a7chunk_7]",
+    "citations": [
+      "[Demo account behaviour \u00a7chunk_7]"
+    ],
+    "used_chunk_ids": [
+      "chunk_7"
+    ]
+  },
+  {
+    "query_id": "Q2",
+    "answer_label": "grounded_answer",
+    "answer": "Demo accounts do not expire, so you can use them indefinitely for practice. [Demo account behaviour \u00a7chunk_8]",
+    "citations": [
+      "[Demo account behaviour \u00a7chunk_8]"
+    ],
+    "used_chunk_ids": [
+      "chunk_8"
+    ]
+  },
+  {
+    "query_id": "Q3",
+    "answer_label": "grounded_answer",
+    "answer": "You can switch between demo and real accounts without losing your trading history. [Demo account behaviour \u00a7chunk_8]",
+    "citations": [
+      "[Demo account behaviour \u00a7chunk_8]"
+    ],
+    "used_chunk_ids": [
+      "chunk_8"
+    ]
+  },
+  {
+    "query_id": "Q4",
+    "answer_label": "grounded_answer",
+    "answer": "However, weekends and public holidays are not counted as business days, so a withdrawal initiated on Friday may not appear in your account until the following Tuesday. [Cash withdrawal processing \u00a7chunk_3]",
+    "citations": [
+      "[Cash withdrawal processing \u00a7chunk_3]"
+    ],
+    "used_chunk_ids": [
+      "chunk_3"
+    ]
+  },
+  {
+    "query_id": "Q5",
+    "answer_label": "grounded_answer",
+    "answer": "The exact timeline depends on your bank and the withdrawal method chosen. [Cash withdrawal processing \u00a7chunk_2]",
+    "citations": [
+      "[Cash withdrawal processing \u00a7chunk_2]"
+    ],
+    "used_chunk_ids": [
+      "chunk_2"
+    ]
+  }
+]

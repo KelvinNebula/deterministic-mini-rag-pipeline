@@ -1,0 +1,4 @@
+Title: Password reset and account recovery
+Section: Account access
+
+If you forgot your password you can reset it via the account recovery flow. You will receive an email with a secure link to reset your password. For additional verification, you may be asked to provide identification details.

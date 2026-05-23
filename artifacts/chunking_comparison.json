@@ -1,0 +1,17 @@
+{
+  "strategies": [
+    {
+      "name": "paragraph",
+      "top3_hit_rate": 0.8,
+      "total_chunks": 8,
+      "notes": "Paragraph chunks preserve natural facts and are easier to cite."
+    },
+    {
+      "name": "fixed_size",
+      "top3_hit_rate": 1.0,
+      "total_chunks": 6,
+      "notes": "Fixed-size chunks are uniform but may split facts across boundaries."
+    }
+  ],
+  "brief_tradeoff": "Paragraph chunks are more readable; fixed-size chunks are more uniform but can split related facts."
+}

@@ -1,0 +1,54 @@
+{
+  "records": [
+    {
+      "query_id": "Q1",
+      "answer_label": "grounded_answer",
+      "citations": [
+        "[Demo account behaviour \u00a7chunk_7]"
+      ],
+      "is_valid_grounding": true,
+      "issues": []
+    },
+    {
+      "query_id": "Q2",
+      "answer_label": "grounded_answer",
+      "citations": [
+        "[Demo account behaviour \u00a7chunk_8]"
+      ],
+      "is_valid_grounding": true,
+      "issues": []
+    },
+    {
+      "query_id": "Q3",
+      "answer_label": "grounded_answer",
+      "citations": [
+        "[Demo account behaviour \u00a7chunk_8]"
+      ],
+      "is_valid_grounding": true,
+      "issues": []
+    },
+    {
+      "query_id": "Q4",
+      "answer_label": "grounded_answer",
+      "citations": [
+        "[Cash withdrawal processing \u00a7chunk_3]"
+      ],
+      "is_valid_grounding": true,
+      "issues": []
+    },
+    {
+      "query_id": "Q5",
+      "answer_label": "grounded_answer",
+      "citations": [
+        "[Cash withdrawal processing \u00a7chunk_2]"
+      ],
+      "is_valid_grounding": true,
+      "issues": []
+    }
+  ],
+  "summary": {
+    "valid_grounding": 5,
+    "invalid_grounding": 0,
+    "total_answers": 5
+  }
+}

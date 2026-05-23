@@ -1,0 +1,4 @@
+Title: Document verification requirements
+Section: KYC and verification
+
+To verify your account you may need to submit photo ID and proof of address. Accepted IDs include passports and driving licences. Proof of address must be recent and show your name and address clearly.
